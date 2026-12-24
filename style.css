@@ -664,3 +664,19 @@ footer{
     padding:12px 0;
   }
 }
+
+/* CARDS COMPACTOS */
+.notice-list{grid-template-columns:repeat(2,1fr)}
+.notice-card{grid-template-columns:130px 1fr;gap:18px}
+.notice-card:last-child{grid-column:1 / -1} /* o 7º card ocupa a linha toda */
+.notice-image{min-height:130px;font-size:2.6rem}
+.meta{gap:6px 14px;margin-top:10px}
+
+@media(max-width:950px){
+  .notice-list{grid-template-columns:1fr}
+}
+
+@media(max-width:620px){
+  .notice-card{grid-template-columns:1fr}
+  .notice-image{min-height:100px}
+}
